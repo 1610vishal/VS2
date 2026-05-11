@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>वैष्णवी शिंदे — करिअर मार्गदर्शक</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Noto Sans Devanagari', sans-serif; background: #f4f0eb; color: #1a1a1a; min-height: 100vh; }
+
+  /* HEADER */
+  .header { background: linear-gradient(135deg, #4a148c 0%, #880e4f 100%); padding: 32px 20px 24px; text-align: center; }
+  .header-badge { display: inline-block; background: rgba(255,255,255,0.12); border-radius: 20px; padding: 4px 18px; font-size: 12px; color: #e1bee7; letter-spacing: 1px; margin-bottom: 10px; }
+  .header-name { font-family: 'Noto Serif Devanagari', serif; font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .header-sub { font-size: 15px; color: #f48fb1; margin-bottom: 12px; }
+  .header-pill { display: inline-block; background: rgba(255,255,255,0.13); border-radius: 20px; padding: 5px 20px; font-size: 13px; color: #ffd54f; font-weight: 600; }
+
+  /* INTRO */
+  .intro { background: #fff8e1; border-left: 4px solid #f9a825; margin: 16px; padding: 13px 16px; border-radius: 8px; font-size: 13.5px; line-height: 1.8; color: #4a3000; }
+
+  /* NAV TABS */
+  .nav-wrap { display: flex; overflow-x: auto; gap: 8px; padding: 12px 16px; scrollbar-width: none; }
+  .nav-wrap::-webkit-scrollbar { display: none; }
+  .nav-btn { flex-shrink: 0; border-radius: 24px; padding: 7px 16px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; border: 2px solid; transition: all 0.2s; font-family: 'Noto Sans Devanagari', sans-serif; }
+
+  /* SECTION */
+  .section-wrap { margin: 0 16px; }
+  .section-head { border-radius: 12px 12px 0 0; padding: 14px 18px; }
+  .section-title { font-size: 20px; font-weight: 700; color: #fff; }
+  .section-subtitle { font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 2px; }
+  .section-tip { margin-top: 10px; background: rgba(255,255,255,0.15); border-radius: 8px; padding: 8px 12px; font-size: 12.5px; color: #fff; }
+
+  /* SUB TABS */
+  .sub-tabs { display: flex; background: #fff; }
+  .sub-tab { flex: 1; padding: 10px; background: none; border: none; border-bottom: 3px solid transparent; font-size: 13px; font-weight: 400; color: #888; cursor: pointer; font-family: 'Noto Sans Devanagari', sans-serif; transition: all 0.2s; }
+  .sub-tab.active { font-weight: 700; border-bottom-color: currentColor; }
+
+  /* CAREER CARDS */
+  .career-list { background: #fff; border-radius: 0 0 12px 12px; overflow: hidden; }
+  .career-item { padding: 14px 16px; display: flex; gap: 10px; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #f0f0f0; }
+  .career-item:last-child { border-bottom: none; }
+  .career-item.alt { background: var(--section-light); }
+  .career-name { font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+  .career-tag { display: inline-block; color: #fff; border-radius: 12px; padding: 2px 8px; font-size: 10px; font-weight: 700; margin-left: 8px; vertical-align: middle; }
+  .career-step { font-size: 12px; color: #555; display: flex; align-items: flex-start; gap: 5px; margin-bottom: 3px; line-height: 1.5; }
+  .career-arrow { font-weight: 700; font-size: 14px; flex-shrink: 0; }
+  .career-meta { text-align: right; flex-shrink: 0; }
+  .career-time { color: #fff; border-radius: 8px; padding: 4px 10px; font-size: 12px; font-weight: 700; margin-bottom: 4px; white-space: nowrap; }
+  .career-salary { font-size: 11.5px; font-weight: 600; }
+
+  /* EXAM LIST */
+  .exam-list { background: #fff; border-radius: 0 0 12px 12px; padding: 16px; }
+  .exam-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; border-radius: 8px; padding: 10px 12px; font-size: 13px; color: #333; line-height: 1.5; }
+
+  /* INTEREST MAP */
+  .interest-section { margin: 20px 16px 0; }
+  .card-head { border-radius: 12px 12px 0 0; padding: 12px 18px; }
+  .card-head-title { font-size: 16px; font-weight: 700; color: #fff; }
+  .card-head-sub { font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 2px; }
+  .interest-list { background: #fff; border-radius: 0 0 12px 12px; overflow: hidden; }
+  .interest-item { display: flex; gap: 10px; padding: 11px 16px; border-bottom: 1px solid #eee; align-items: flex-start; }
+  .interest-item:last-child { border-bottom: none; }
+  .interest-item.alt { background: #f8f4ff; }
+  .interest-label { font-weight: 700; font-size: 13px; color: #4a148c; margin-bottom: 2px; }
+  .interest-careers { font-size: 12px; color: #555; }
+
+  /* ACTION STEPS */
+  .steps-section { margin: 20px 16px 0; }
+  .step-list { background: #fff; border-radius: 0 0 12px 12px; overflow: hidden; }
+  .step-btn { width: 100%; background: #fff; border: none; border-bottom: 1px solid #eee; padding: 13px 16px; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left; transition: background 0.2s; font-family: 'Noto Sans Devanagari', sans-serif; }
+  .step-btn.open { border-bottom: none; }
+  .step-icon { font-size: 22px; flex-shrink: 0; }
+  .step-title { flex: 1; font-weight: 700; font-size: 13.5px; }
+  .step-arrow { font-size: 14px; }
+  .step-body { padding: 4px 16px 14px 52px; display: none; }
+  .step-body.open { display: block; }
+  .step-item { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 13px; color: #333; line-height: 1.6; }
+
+  /* SCHOLARSHIP */
+  .scholarship { margin: 16px 16px 0; background: #fff8e1; border: 2px solid #f9a825; border-radius: 12px; padding: 14px 16px; }
+  .scholarship-title { font-weight: 700; font-size: 14px; color: #e65100; margin-bottom: 10px; }
+  .scholarship-item { font-size: 12.5px; color: #555; margin-bottom: 6px; display: flex; gap: 6px; line-height: 1.5; }
+
+  /* FINAL */
+  .final { margin: 16px; background: linear-gradient(135deg, #4a148c, #880e4f); border-radius: 12px; padding: 22px 18px; text-align: center; }
+  .final-quote { font-family: 'Noto Serif Devanagari', serif; font-size: 13.5px; color: #f3e5f5; line-height: 1.9; margin-bottom: 14px; }
+  .final-sign { font-size: 13px; color: #f48fb1; font-weight: 600; }
+
+  /* FOOTER */
+  .footer { text-align: center; padding: 14px; font-size: 11px; color: #aaa; margin-bottom: 10px; }
+
+  /* HIDDEN */
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-badge">✨ विशेष तयार केलेला मार्गदर्शक ✨</div>
+  <div class="header-name">वैष्णवी शिंदेसाठी</div>
+  <div class="header-sub">करिअर मार्गदर्शक — इयत्ता १०वी नंतर</div>
+  <div class="header-pill">🎓 ७०%+ गुण &nbsp;|&nbsp; उज्ज्वल भविष्य</div>
+</div>
+
+<!-- INTRO -->
+<div class="intro">
+  <b>प्रिय वैष्णवी,</b> तुमच्यासमोर आता अनेक करिअरचे मार्ग खुले आहेत. खाली प्रत्येक शाखेची माहिती, कालावधी, पगार आणि स्टेप-बाय-स्टेप योजना दिली आहे. <b>योग्य निवड करा आणि मेहनत करा — यश नक्की मिळेल! 💪</b>
+</div>
+
+<!-- NAV -->
+<div class="nav-wrap" id="navWrap"></div>
+
+<!-- SECTION CONTENT -->
+<div class="section-wrap" id="sectionWrap"></div>
+
+<!-- INTEREST MAP -->
+<div class="interest-section">
+  <div class="card-head" style="background: linear-gradient(135deg,#1a3a6b,#4a148c)">
+    <div class="card-head-title">🎯 तुमच्या आवडीनुसार करिअर शोधा</div>
+    <div class="card-head-sub">तुमची आवड कोणती? त्यानुसार योग्य करिअर पहा</div>
+  </div>
+  <div class="interest-list">
+    <div class="interest-item"><div><div class="interest-label">✦ गणित + विज्ञान आवडते</div><div class="interest-careers">Engineering, CA, Computer Science, BSc</div></div></div>
+    <div class="interest-item alt"><div><div class="interest-label">✦ जीव, शरीर, आरोग्य</div><div class="interest-careers">MBBS, Pharmacy, Nursing, Biotechnology</div></div></div>
+    <div class="interest-item"><div><div class="interest-label">✦ इतिहास, राज्यशास्त्र</div><div class="interest-careers">MPSC/UPSC, Law, Journalism, Teaching</div></div></div>
+    <div class="interest-item alt"><div><div class="interest-label">✦ व्यापार, पैसे व्यवस्थापन</div><div class="interest-careers">CA, MBA, BBA, Banking, CS</div></div></div>
+    <div class="interest-item"><div><div class="interest-label">✦ Drawing, Design, Creative</div><div class="interest-careers">Fine Arts, Fashion Design, Architecture, Graphic Design</div></div></div>
+    <div class="interest-item alt"><div><div class="interest-label">✦ लवकर स्वावलंबी व्हायचे</div><div class="interest-careers">ITI, Diploma, Digital Marketing, Vocational Courses</div></div></div>
+    <div class="interest-item"><div><div class="interest-label">✦ लोकांना मदत करणे</div><div class="interest-careers">Nursing, Social Work, Teaching, Anganwadi</div></div></div>
+    <div class="interest-item alt"><div><div class="interest-label">✦ Computer, Coding, Tech</div><div class="interest-careers">BCA, B.Tech CS, Web Development, App Development</div></div></div>
+  </div>
+</div>
+
+<!-- ACTION STEPS -->
+<div class="steps-section">
+  <div class="card-head" style="background: linear-gradient(135deg,#1b5e20,#0d6e6e)">
+    <div class="card-head-title">🚀 स्टेप-बाय-स्टेप कृती योजना</div>
+    <div class="card-head-sub">वैष्णवीसाठी — आत्तापासून ते यशापर्यंत</div>
+  </div>
+  <div class="step-list" id="stepList"></div>
+</div>
+
+<!-- SCHOLARSHIP -->
+<div class="scholarship">
+  <div class="scholarship-title">🎓 Scholarship — मोफत शिक्षणाची संधी</div>
+  <div class="scholarship-item"><span>🔸</span> mahascholarship.gov.in — EBC, OBC, SC/ST Scholarship</div>
+  <div class="scholarship-item"><span>🔸</span> NSP (National Scholarship Portal) — scholarships.gov.in</div>
+  <div class="scholarship-item"><span>🔸</span> PMKVY — मोफत कौशल्य प्रशिक्षण (Skill India)</div>
+  <div class="scholarship-item"><span>🔸</span> Minority Scholarship — अल्पसंख्याक विद्यार्थ्यांसाठी</div>
+  <div class="scholarship-item"><span>🔸</span> mahaswayam.gov.in — नोकरी व प्रशिक्षण एकाच ठिकाणी</div>
+</div>
+
+<!-- FINAL MESSAGE -->
+<div class="final">
+  <div style="font-size:24px;margin-bottom:10px">🌸</div>
+  <div style="font-size:15px;font-weight:700;color:#ffd54f;margin-bottom:12px">वैष्णवी, तुमच्यासाठी एक संदेश</div>
+  <div class="final-quote">"यश हे एका रात्रीत मिळत नाही, पण जे दररोज एक पाऊल पुढे टाकतात त्यांना नक्कीच मिळते. तुमच्या ७०%+ गुणांनी सिद्ध केले आहे की तुम्ही मेहनती आहात. आता फक्त योग्य दिशा निवडा आणि चालत राहा!"</div>
+  <div class="final-sign">— तुमच्या उज्ज्वल भविष्यासाठी शुभेच्छा! 🎯✨</div>
+</div>
+
+<div class="footer">Made with ❤️ for Vaishnavi Shinde</div>
+
+<script>
+const sections = [
+  {
+    id:"science", icon:"🔬", title:"विज्ञान शाखा", subtitle:"Science Stream",
+    color:"#0d6e6e", light:"#e0f4f4", accent:"#0a9396",
+    tip:"गणित व विज्ञान मजबूत असेल तर हा मार्ग निवडा.",
+    careers:[
+      { name:"वैद्यकीय डॉक्टर (MBBS)", tag:"अत्यंत प्रतिष्ठित", steps:["PCB — ११वी-१२वी: २ वर्षे","NEET परीक्षा","MBBS: ५.५ वर्षे + Internship"], total:"~८ वर्षे", salary:"₹५०,०००–२ लाख+" },
+      { name:"इंजिनिअर (B.E./B.Tech)", tag:"खूप मागणी", steps:["PCM — ११वी-१२वी: २ वर्षे","JEE / MHT-CET परीक्षा","B.E./B.Tech: ४ वर्षे"], total:"~६ वर्षे", salary:"₹२५,०००–१ लाख+" },
+      { name:"फार्मसी (B.Pharm)", tag:"", steps:["PCB/PCM — २ वर्षे","MHT-CET परीक्षा","B.Pharm: ४ वर्षे"], total:"~६ वर्षे", salary:"₹२०,०००–६०,०००" },
+      { name:"नर्सिंग (B.Sc Nursing)", tag:"", steps:["PCB — २ वर्षे","Entrance Exam","B.Sc Nursing: ४ वर्षे"], total:"~६ वर्षे", salary:"₹१८,०००–५०,०००" },
+      { name:"Computer Science (BCA)", tag:"भविष्य उज्ज्वल", steps:["PCM — २ वर्षे","Entrance Exam","BCA: ३ वर्षे"], total:"~५ वर्षे", salary:"₹२५,०००–८०,०००" },
+      { name:"BSc / Biotechnology", tag:"", steps:["PCB/PCM — २ वर्षे","Entrance Exam","BSc: ३–४ वर्षे"], total:"~५–६ वर्षे", salary:"₹१५,०००–५०,०००" },
+    ],
+    exams:["NEET — वैद्यकीय प्रवेशासाठी","JEE Main/Advanced — इंजिनिअरिंग","MHT-CET — महाराष्ट्र Engineering/Medical","BITSAT — BITS Pilani साठी"]
+  },
+  {
+    id:"commerce", icon:"💼", title:"वाणिज्य शाखा", subtitle:"Commerce Stream",
+    color:"#1a3a6b", light:"#e8edf8", accent:"#2952a3",
+    tip:"व्यापार, पैसे, Accounts यात रुची असेल तर हा मार्ग उत्तम.",
+    careers:[
+      { name:"CA (Chartered Accountant)", tag:"सर्वात प्रतिष्ठित", steps:["Commerce — ११वी-१२वी: २ वर्षे","CA Foundation → Inter → Final","Articleship: ३ वर्षे"], total:"~५–६ वर्षे", salary:"₹५०,०००–५ लाख+" },
+      { name:"BBA + MBA", tag:"", steps:["Commerce — २ वर्षे","BBA: ३ वर्षे","MBA: २ वर्षे"], total:"~७ वर्षे", salary:"₹३०,०००–२ लाख" },
+      { name:"CS (Company Secretary)", tag:"", steps:["Commerce — २ वर्षे","CSEET + Executive","Professional Program"], total:"~५ वर्षे", salary:"₹३५,०००–१.५ लाख" },
+      { name:"बँकिंग (Bank PO)", tag:"सरकारी सुरक्षितता", steps:["Commerce — २ वर्षे","पदवी: ३ वर्षे","IBPS/SBI PO परीक्षा"], total:"~५–६ वर्षे", salary:"₹२५,०००–६०,०००" },
+      { name:"B.Com (Regular)", tag:"", steps:["Commerce — २ वर्षे","B.Com: ३ वर्षे"], total:"~५ वर्षे", salary:"₹१५,०००–४०,०००" },
+      { name:"Hotel Management (BHM)", tag:"", steps:["Commerce — २ वर्षे","BHM: ३–४ वर्षे","Internship"], total:"~५–६ वर्षे", salary:"₹२०,०००–८०,०००" },
+    ],
+    exams:["CA Foundation — ICAI (दहावी नंतरही देता येते)","IPMAT — IIM Integrated MBA (५ वर्षे)","DU JAT — Delhi University BBA/BMS","SET — Symbiosis University"]
+  },
+  {
+    id:"arts", icon:"🎨", title:"कला शाखा", subtitle:"Arts / Humanities",
+    color:"#7b1fa2", light:"#f3e8f9", accent:"#9c27b0",
+    tip:"MPSC/UPSC चे ध्येय असेल तर Arts शाखा सर्वात योग्य.",
+    careers:[
+      { name:"IAS/IPS (UPSC)", tag:"सर्वोच्च प्रतिष्ठा", steps:["Arts — २ वर्षे","कोणतीही पदवी: ३ वर्षे","UPSC तयारी: १–३ वर्षे"], total:"~७–१० वर्षे", salary:"₹५६,१००–२.५ लाख" },
+      { name:"MPSC (राज्यसेवा अधिकारी)", tag:"महाराष्ट्र सरकार", steps:["Arts — २ वर्षे","पदवी: ३ वर्षे","MPSC तयारी: १–२ वर्षे"], total:"~६–८ वर्षे", salary:"₹३०,०००–१ लाख" },
+      { name:"वकील (BA LLB)", tag:"", steps:["Arts — २ वर्षे","BA LLB: ५ वर्षे (Integrated)","Enrollment + Practice"], total:"~७–८ वर्षे", salary:"₹३०,०००–५ लाख+" },
+      { name:"पत्रकारिता (Journalism)", tag:"", steps:["Arts — २ वर्षे","BA Journalism: ३ वर्षे"], total:"~५ वर्षे", salary:"₹१५,०००–६०,०००" },
+      { name:"शिक्षक (B.Ed)", tag:"सन्माननीय", steps:["Arts — २ वर्षे","BA: ३ वर्षे","B.Ed: २ वर्षे + TET"], total:"~७ वर्षे", salary:"₹२५,०००–६०,०००" },
+      { name:"Fine Arts / Fashion Design", tag:"Creative", steps:["Arts — २ वर्षे","BFA / B.Design: ४ वर्षे"], total:"~६ वर्षे", salary:"₹१५,०००–१ लाख+" },
+    ],
+    exams:["CLAT — Law (National Law Universities)","CUET — Central Universities BA प्रवेश","NID/NIFT — Design कॉलेजसाठी","IIMC — Mass Communication"]
+  },
+  {
+    id:"vocational", icon:"🛠️", title:"व्यावसायिक अभ्यासक्रम", subtitle:"Short-Term & Vocational",
+    color:"#bf360c", light:"#fdf0ec", accent:"#e64a19",
+    tip:"लवकर स्वावलंबी व्हायचे असेल तर हे अभ्यासक्रम उत्तम.",
+    careers:[
+      { name:"ITI (Industrial Training)", tag:"लवकर नोकरी", steps:["दहावी नंतर थेट प्रवेश","कालावधी: १–२ वर्षे"], total:"१–२ वर्षे", salary:"₹१५,०००–५०,०००" },
+      { name:"Diploma (Polytechnic)", tag:"", steps:["दहावी नंतर थेट प्रवेश","Engineering Diploma: ३ वर्षे"], total:"३ वर्षे", salary:"₹१८,०००–६०,०००" },
+      { name:"Digital Marketing", tag:"Work From Home", steps:["कोर्स: ३–६ महिने","Online Certification"], total:"३–६ महिने", salary:"₹१५,०००–६०,०००" },
+      { name:"Graphic / Web Design", tag:"Freelancing शक्य", steps:["कोर्स: ६–१२ महिने","Portfolio तयार करा"], total:"६–१२ महिने", salary:"₹१५,०००–८०,०००" },
+      { name:"Beauty & Wellness", tag:"स्वतःचा व्यवसाय", steps:["कोर्स: ६–१२ महिने","Certificate"], total:"६–१२ महिने", salary:"₹१२,०००–५०,०००" },
+      { name:"Nursing Assistant (GNM)", tag:"", steps:["दहावी नंतर प्रवेश","GNM: ३ वर्षे + Internship"], total:"~३.५ वर्षे", salary:"₹१८,०००–४५,०००" },
+    ],
+    exams:["PMKVY — मोफत कौशल्य प्रशिक्षण (सरकारी)","Skill Maharashtra — MSDC योजना","DDU-GKY — ग्रामीण भागासाठी मोफत","MSCIT — Computer Course ₹४,०००"]
+  },
+  {
+    id:"govt", icon:"🏛️", title:"सरकारी नोकरी मार्ग", subtitle:"Government Jobs",
+    color:"#1b5e20", light:"#eaf5eb", accent:"#2e7d32",
+    tip:"नोकरीची सुरक्षितता, पेन्शन आणि समाजात मान हवा असेल तर सर्वोत्तम.",
+    careers:[
+      { name:"Maharashtra Police Constable", tag:"वयोमर्यादा: १८–२८", steps:["बारावी पास","Physical + Written Test"], total:"बारावी नंतर", salary:"₹१९,९००–६३,२००" },
+      { name:"SSC GD (BSF/CRPF)", tag:"वयोमर्यादा: १८–२३", steps:["दहावी पास","Physical + Medical + Written"], total:"दहावी नंतर", salary:"₹२१,७००–६९,१००" },
+      { name:"Railway Group D (RRB)", tag:"वयोमर्यादा: १८–३३", steps:["दहावी + ITI","RRB परीक्षा"], total:"दहावी + १–२ वर्षे", salary:"₹१८,०००–५६,९००" },
+      { name:"SSC CHSL (10+2 Level)", tag:"वयोमर्यादा: १८–२७", steps:["बारावी पास","SSC CHSL परीक्षा"], total:"बारावी नंतर", salary:"₹२५,५००–८१,१००" },
+      { name:"Indian Army (Soldier GD)", tag:"वयोमर्यादा: १७.५–२१", steps:["दहावी पास","Physical + Medical + Written"], total:"दहावी नंतर", salary:"₹२१,७००–६९,१००" },
+      { name:"Anganwadi Supervisor", tag:"महिलांसाठी उत्तम", steps:["बारावी/पदवी","State Recruitment Test"], total:"बारावी नंतर", salary:"₹२५,०००–४०,०००" },
+    ],
+    exams:["mpsc.gov.in — MPSC अधिकृत वेबसाइट","ssc.nic.in — केंद्रीय SSC परीक्षा","mahapolice.gov.in — पोलीस भरती","joinindianarmy.nic.in — सैन्य भरती"]
+  }
+];
+
+const steps = [
+  { icon:"🎯", title:"स्टेप १ — आत्ता करा (जून–जुलै)", color:"#0d6e6e", bg:"#e0f4f4",
+    items:["दहावी मार्कशीट — ५ Xerox काढा, सुरक्षित ठेवा","fyjc.org.in वर ११वी Online Admission Form भरा","पालकांशी बजेट आणि करिअरबद्दल बोला","आवडती शाखा निवडा — Science / Commerce / Arts"] },
+  { icon:"📚", title:"स्टेप २ — ११वी–१२वी (२ वर्षे)", color:"#1a3a6b", bg:"#e8edf8",
+    items:["Boards मध्ये चांगले गुण मिळवा — हे खूप महत्त्वाचे","Entrance Exam ची तयारी ११वी पासूनच सुरू करा","NCC, NSS, खेळ — Extra Curricular जरूर करा","English, Computer, Communication Skills सुधारा"] },
+  { icon:"📝", title:"स्टेप ३ — बारावी नंतर (Entrance Exams)", color:"#7b1fa2", bg:"#f3e8f9",
+    items:["मार्च–एप्रिल: बारावी परीक्षा द्या","मे: MHT-CET / NEET / JEE Results","जून–जुलै: Counselling व Admission","mahascholarship.gov.in — Scholarship साठी अर्ज जरूर करा"] },
+  { icon:"🎓", title:"स्टेप ४ — पदवी / प्रशिक्षण (३–५ वर्षे)", color:"#bf360c", bg:"#fdf0ec",
+    items:["Internship करा — Real Experience महत्त्वाचे","LinkedIn Profile तयार करा","सरकारी नोकरीचे ध्येय असेल तर MPSC/SSC तयारी सुरू करा","Part-time / Freelancing सुरू करा"] },
+  { icon:"🏆", title:"स्टेप ५ — यशाचा मार्ग (दीर्घकालीन)", color:"#1b5e20", bg:"#eaf5eb",
+    items:["पहिली नोकरी मिळाल्यावर Higher Studies विचारात घ्या","Savings + Investments सुरू करा","Mentors शोधा — अनुभवी लोकांचा सल्ला घ्या","स्वतःवर विश्वास ठेवा — मेहनत यशाचा रस्ता दाखवते!"] },
+];
+
+let activeSection = "science";
+let activeTab = "careers";
+
+function renderNav() {
+  const wrap = document.getElementById("navWrap");
+  wrap.innerHTML = sections.map(s => `
+    <button class="nav-btn" id="nav-${s.id}" onclick="switchSection('${s.id}')"
+      style="background:${activeSection===s.id?s.color:'#fff'};color:${activeSection===s.id?'#fff':s.color};border-color:${s.color};box-shadow:${activeSection===s.id?`0 3px 10px ${s.color}66`:'none'}">
+      ${s.icon} ${s.title}
+    </button>`).join("");
+}
+
+function renderSection() {
+  const s = sections.find(x => x.id === activeSection);
+  const wrap = document.getElementById("sectionWrap");
+  const careersHTML = s.careers.map((c,i) => `
+    <div class="career-item ${i%2===1?'alt':''}" style="--section-light:${s.light}; ${i%2===1?`background:${s.light}`:''}">
+      <div style="flex:1">
+        <div class="career-name" style="color:${s.color}">
+          ${c.name}
+          ${c.tag?`<span class="career-tag" style="background:${s.color}">${c.tag}</span>`:''}
+        </div>
+        ${c.steps.map(st=>`
+          <div class="career-step">
+            <span class="career-arrow" style="color:${s.accent}">→</span> ${st}
+          </div>`).join("")}
+      </div>
+      <div class="career-meta">
+        <div class="career-time" style="background:${s.color}">⏱ ${c.total}</div>
+        <div class="career-salary" style="color:${s.color}">💰 ${c.salary}</div>
+      </div>
+    </div>`).join("");
+
+  const examsHTML = `<div class="exam-list">
+    <div style="font-size:13px;font-weight:700;color:${s.color};margin-bottom:12px">महत्त्वाच्या प्रवेश परीक्षा</div>
+    ${s.exams.map(e=>`
+      <div class="exam-item" style="background:${s.light}">
+        <span style="color:${s.color};font-size:16px">🔹</span> ${e}
+      </div>`).join("")}
+  </div>`;
+
+  wrap.innerHTML = `
+    <div class="section-head" style="background:${s.color}">
+      <div class="section-title">${s.icon} ${s.title}</div>
+      <div class="section-subtitle">${s.subtitle}</div>
+      <div class="section-tip">💡 ${s.tip}</div>
+    </div>
+    <div style="display:flex;background:#fff">
+      <button class="sub-tab ${activeTab==='careers'?'active':''}" style="color:${s.color}" onclick="switchTab('careers')">📋 करिअर पर्याय</button>
+      <button class="sub-tab ${activeTab==='exams'?'active':''}" style="color:${s.color}" onclick="switchTab('exams')">📝 प्रवेश परीक्षा</button>
+    </div>
+    ${activeTab==='careers'?`<div class="career-list">${careersHTML}</div>`:examsHTML}
+  `;
+}
+
+function renderSteps() {
+  const list = document.getElementById("stepList");
+  list.innerHTML = steps.map((s,i) => `
+    <div>
+      <button class="step-btn" id="stepbtn-${i}" onclick="toggleStep(${i})" style="">
+        <span class="step-icon">${s.icon}</span>
+        <span class="step-title" style="color:${s.color}">${s.title}</span>
+        <span class="step-arrow" style="color:${s.color}" id="steparrow-${i}">▼</span>
+      </button>
+      <div class="step-body" id="stepbody-${i}" style="background:${s.bg}">
+        ${s.items.map(item=>`
+          <div class="step-item">
+            <span style="color:${s.color};font-weight:700;flex-shrink:0">✅</span> ${item}
+          </div>`).join("")}
+      </div>
+    </div>`).join("");
+}
+
+function switchSection(id) {
+  activeSection = id;
+  activeTab = "careers";
+  renderNav();
+  renderSection();
+}
+
+function switchTab(tab) {
+  activeTab = tab;
+  renderSection();
+}
+
+function toggleStep(i) {
+  const body = document.getElementById(`stepbody-${i}`);
+  const btn = document.getElementById(`stepbtn-${i}`);
+  const arrow = document.getElementById(`steparrow-${i}`);
+  const isOpen = body.classList.contains("open");
+  body.classList.toggle("open", !isOpen);
+  btn.classList.toggle("open", !isOpen);
+  arrow.textContent = isOpen ? "▼" : "▲";
+  if (!isOpen) btn.style.background = steps[i].bg;
+  else btn.style.background = "#fff";
+}
+
+// Init
+renderNav();
+renderSection();
+renderSteps();
+</script>
+</body>
+</html>
